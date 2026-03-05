@@ -1,0 +1,66 @@
+.sell-page {
+    min-height: 80vh;
+    padding-top: 8rem;
+    padding-bottom: 4rem;
+    background: radial-gradient(circle at top center, rgba(16, 185, 129, 0.1), transparent 50%);
+}
+
+.sell-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.sell-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, #10B981, #fff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.sell-form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 3rem;
+    border-radius: 1rem;
+}
+
+.sell-submit-btn {
+    width: 100%;
+    margin-top: 1.5rem;
+    background: var(--secondary);
+}
+
+.sell-submit-btn:hover {
+    background: #059669;
+}
+
+.image-preview {
+    margin-top: 0.75rem;
+    padding: 0.5rem;
+    border-radius: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.preview-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+    align-self: flex-start;
+    padding-left: 0.5rem;
+}
+
+.preview-img {
+    max-width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(var(--text-rgb), 0.1);
+}

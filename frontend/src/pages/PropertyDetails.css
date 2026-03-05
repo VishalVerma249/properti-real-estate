@@ -1,0 +1,251 @@
+.property-details-page {
+    padding-top: 6rem;
+}
+
+.details-header {
+    margin-bottom: 2rem;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.back-btn:hover {
+    color: var(--primary);
+}
+
+.gallery-section {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+    height: 60vh;
+    min-height: 400px;
+}
+
+.main-image-wrapper {
+    flex: 1;
+    border-radius: 1rem;
+    overflow: hidden;
+    position: relative;
+    padding: 0.5rem;
+}
+
+.main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.gallery-badge {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    background: var(--primary);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.thumbnail-strip {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.thumbnail {
+    flex: 1;
+    border-radius: 1rem;
+    overflow: hidden;
+    padding: 0.25rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.thumbnail:hover {
+    transform: scale(1.02);
+}
+
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    opacity: 0.8;
+}
+
+.content-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.spec-card,
+.reviews-card {
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    background: linear-gradient(to right, #fff, var(--text-muted));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+[data-theme='light'] .title {
+    background: linear-gradient(to right, var(--text), var(--primary-hover));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--secondary);
+    white-space: nowrap;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-muted);
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+}
+
+.specs-grid {
+    display: flex;
+    gap: 2rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(var(--text-rgb), 0.1);
+    border-bottom: 1px solid rgba(var(--text-rgb), 0.1);
+    margin-bottom: 2rem;
+}
+
+.spec-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text);
+}
+
+.spec-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.spec-value {
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+.description-section h2,
+.reviews-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.description-text {
+    color: var(--text-muted);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.contact-card {
+    padding: 2rem;
+    border-radius: 1.5rem;
+}
+
+.contact-card.sticky {
+    position: sticky;
+    top: 6rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.success-message {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.review-item {
+    padding: 1.5rem;
+    background: rgba(var(--surface-rgb), 0.4);
+    border-radius: 1rem;
+    border: 1px solid rgba(var(--text-rgb), 0.05);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.review-comment {
+    color: var(--text-muted);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.stars {
+    display: flex;
+    gap: 0.25rem;
+}
+
+@media (max-width: 992px) {
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-section {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .thumbnail-strip {
+        width: 100%;
+        flex-direction: row;
+        height: 100px;
+    }
+
+    .title-row {
+        flex-direction: column;
+    }
+}
