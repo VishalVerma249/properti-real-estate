@@ -74,13 +74,14 @@ Properti is entirely environment-agnostic. You can spin up the entire Database, 
    Create a `.env` file at the root or within the backend/frontend directories as required, providing:
    ```env
    # Backend
-   DB_NAME=antigrav
-   DB_USER=postgres
-   DB_PASSWORD=veera
-   GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
+   
+    DB_NAME=your_database_name
+    DB_USER=postgres
+    DB_PASSWORD=your_secure_password
+    GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
 
-   # Frontend
-   VITE_GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
+    # Frontend
+    VITE_GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
    ```
 
 3. **Launch the Container Stack:**
